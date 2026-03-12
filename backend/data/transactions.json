@@ -1,0 +1,58 @@
+[
+    {
+        "id": "1773262817486ocusmavwoxh",
+        "name": "Remboursement nike",
+        "amount": 343,
+        "type": "revenu",
+        "category": "loisirs",
+        "date": "2026-03-11"
+    },
+    {
+        "id": "17729872607721us4hfqfzf9i",
+        "name": "Dev Junior pour faire le projet en web",
+        "amount": 250,
+        "type": "depense",
+        "category": "loisirs",
+        "date": "2026-03-08"
+    },
+    {
+        "id": "1772987162120h1ngc49lobg",
+        "name": "Course",
+        "amount": 123,
+        "type": "depense",
+        "category": "alimentation",
+        "date": "2026-03-08"
+    },
+    {
+        "id": "17729871348900clfes6p7o94",
+        "name": "NAVIGO",
+        "amount": 42,
+        "type": "depense",
+        "category": "autre",
+        "date": "2026-03-08"
+    },
+    {
+        "id": "1772987111758rz5th5xbj4e",
+        "name": "BOURSE",
+        "amount": 300,
+        "type": "depense",
+        "category": "autre",
+        "date": "2026-03-08"
+    },
+    {
+        "id": "1772987092805re3ua81eo3n",
+        "name": "CAF",
+        "amount": 130,
+        "type": "revenu",
+        "category": "autre",
+        "date": "2026-03-08"
+    },
+    {
+        "id": "17729870797341yaryosybtx",
+        "name": "Salaire bnp",
+        "amount": 1400,
+        "type": "revenu",
+        "category": "salaire",
+        "date": "2026-03-08"
+    }
+]
